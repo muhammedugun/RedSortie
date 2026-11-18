@@ -1,2 +1,2 @@
--Çöl ortamındaki arkaplandaki minareler kaldırılacak.
--Oyunu incele ve herhangi bir konuda tutarsızlık var mı diye kontrol et.
+-oyunun görsellerini claude at ve de ki bu oyunda görsel olarak herhangi bir tutarsızlık var mı?
+-total descrutiondaki bilgi kısmında birimlerin bilgilerine göre oyunumuzdaki birimler güncellnecek ve yeni birimler eklenecek.
