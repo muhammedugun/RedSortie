@@ -1,10 +1,4 @@
 -Ses efektleri ekle (elevenlabs ile)
 -oyunun görsellerini claude at ve de ki bu oyunda görsel olarak herhangi bir tutarsızlık var mı?
 -profesyonel bir game designer ve level designer olarak oyunun zorluk eğrisini gözden geçir.
-
-Oyuna şu yeni birimi ekle:
-SHILKA: silahlar: 4x 23mm otomatik top, hedef: hava, haritalar: çöl, orman, gece
-Freedom Sınıfı LCS: Silahlar: 2x30mm otomatik top. Sam fırlatıcı.ç 56mm otomatik top. 12.7mm makineli tüfek. Hedef: Hava birlikleri. Haritalar: Açık deniz
-Arleigh Burke-Sınıfı Muhrip: Silahlar: 2x CIWS, SM-6 Füzeli VLS, TOMAHAWK Füzeli VLS, 127mm top. Hedef: Hava Birlikleri, Harita: Açık deniz
-
-Yeni eklenecek birimin tasarımı oyunun tasarım diline uygun olmalı. Ayrıca oyunumuzdaki birimlerin aralarındaki boyut oranları gerçek hayattakine göre yapılmış yani boyutları gerçek hayat boyutlarını yansıtacak şekilde yapılmış, bu yüzden yeni birim eklediğinde bu kurala uymasına dikkat et.
+-Pikap Kamyonu biriminin atış  menzilini 100 m menzil olarak güncelle.
