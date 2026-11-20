@@ -1,4 +1,0 @@
--Ses efektleri ekle (elevenlabs ile)
--oyunun görsellerini claude at ve de ki bu oyunda görsel olarak herhangi bir tutarsızlık var mı?
--profesyonel bir game designer ve level designer olarak oyunun zorluk eğrisini gözden geçir.
--Pikap Kamyonu biriminin atış  menzilini 100 m menzil olarak güncelle.
