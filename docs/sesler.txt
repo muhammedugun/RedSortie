@@ -29,7 +29,6 @@ ID	Prompt	Loop	Süre	Etki
 ★ ship_explosion	Warship exploding, deep boom followed by metal groaning and tearing	Off	5	75%
 water_splash	Large splash of water from a falling object, short	Off	1.5	75%
 ★ impact_ground	Bullets hitting dirt and gravel, quick dusty impacts	Off	1	80%
-★ impact_metal	Bullets hitting a metal helicopter hull, sharp pings and clanks	Off	1	80%
 building_collapse	Concrete building collapsing, crumbling rubble and heavy debris	Off	4	70%
 
 3) Oyuncu aracı
@@ -38,8 +37,6 @@ ID	Prompt	Loop	Süre	Etki
 ★ rotor_light	Small light helicopter rotor loop, fast chopping blades with turbine whine, seamless	On	4	65%
 ★ rotor_heavy	Heavy attack helicopter rotor loop, deep slow thumping blades with twin turbine whine, seamless	On	4	65%
 ★ jet_engine	Fighter jet engine loop, steady roaring turbine, seamless	On	4	65%
-engine_damaged	Damaged helicopter engine sputtering and coughing, struggling	On	3	70%
-★ crash	Helicopter crashing into the ground, metal tearing, heavy impact, debris	Off	4	75%
 ★ alarm_lowhp	Cockpit low health warning alarm, urgent repeating beeps	On	2	85%
 ★ missile_warning	Cockpit incoming missile warning, fast shrill beeping	On	2	85%
 
