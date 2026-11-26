@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Red Sortie</title>
+<link href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Russo+One&family=Rubik:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="g"></div><div id="ov"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/phaser/3.80.1/phaser.min.js"></script>
+<!-- Ses (veri + motor) -->
+<script src="js/audio/sfx-data-weapons.js"></script>
+<script src="js/audio/sfx-data-explosions.js"></script>
+<script src="js/audio/sfx-data-ambient.js"></script>
+<script src="js/audio/sfx-data-units.js"></script>
+<script src="js/audio/sfx-data-ui.js"></script>
+<script src="js/audio/sfx.js"></script>
+<!-- Yapılandırma ve sistemler -->
+<script src="js/config/vehicles.js"></script>
+<script src="js/systems/flight-config.js"></script>
+<script src="js/systems/input.js"></script>
+<script src="js/systems/ballistics.js"></script>
+<script src="js/systems/level-design.js"></script>
+<script src="js/data/definitions.js"></script>
+<script src="js/core/state.js"></script>
+<!-- Çizim (render) -->
+<script src="js/render/helpers.js"></script>
+<script src="js/render/helicopters.js"></script>
+<script src="js/render/ground-units.js"></script>
+<script src="js/render/aircraft.js"></script>
+<script src="js/render/naval.js"></script>
+<script src="js/render/world.js"></script>
+<script src="js/render/props.js"></script>
+<script src="js/render/scenery.js"></script>
+<!-- Play sahnesi (sınıf iskeleti önce, mixin dosyaları sonra) -->
+<script src="js/scenes/play-scene.js"></script>
+<script src="js/scenes/play-combat.js"></script>
+<script src="js/scenes/play-physics.js"></script>
+<script src="js/scenes/play-update.js"></script>
+<script src="js/scenes/play-draw-units.js"></script>
+<script src="js/scenes/play-ui.js"></script>
+<!-- Arayüz ve oyun akışı (menu() en son çalışır) -->
+<script src="js/ui/icons.js"></script>
+<script src="js/ui/menu.js"></script>
+<script src="js/ui/garage.js"></script>
+<script src="js/ui/game-flow.js"></script>
+</body></html>
